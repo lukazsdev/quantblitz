@@ -29,7 +29,7 @@
         <li>
           No sign-up needed: the app works with a random ID, and the website's free questions work
           without an account. You only sign in, with Apple or Google, to have Premium on the
-          website.
+          website. In the app, signing in is optional.
         </li>
         <li>
           Your progress is saved on your device and backed up to our database so it isn't lost.
@@ -64,10 +64,10 @@
       <p>
         If you buy Premium, as a subscription or a one-time lifetime purchase, the App Store or
         Google Play takes the payment. RevenueCat, our subscription provider, receives a random app
-        user ID, your purchase and subscription records from the store, and basic device information
-        (such as device model, operating system, app version, country and IP address), so it can
-        tell the app whether Premium is on. We don't receive your name, Apple ID, Google account or
-        payment details.
+        user ID (or your account's ID, if you have signed in), your purchase and subscription
+        records from the store, and basic device information (such as device model, operating
+        system, app version, country and IP address), so it can tell the app whether Premium is on.
+        We don't receive your name, Apple ID, Google account or payment details.
       </p>
       <h3>The leaderboard</h3>
       <p>
@@ -140,8 +140,10 @@
         choose to hide your email), and your name if you share it; Google also gives us the profile
         picture address on your Google account. We store these with your account in our database and
         use them only to recognise you when you sign in and to tie Premium to you. We don't receive
-        your password. The same account works in the app, where signing in is optional and arrives
-        with an app update.
+        your password. The same account works in the app, where signing in is optional (in Profile,
+        from version 3.11). If you sign in there, your progress backup is kept under your account
+        instead of a random ID, and RevenueCat receives your account's ID in place of its random
+        one, so that Premium bought in the app opens the website too.
       </p>
 
       <h3>Buying Premium on the website</h3>
@@ -223,13 +225,16 @@
         progress back; an unused backup is deleted after 12 months (30 days if you never finished a
         lesson). To remove everything at once, use Delete my data before deleting the app. You can
         also ask us for a copy of your data, or to correct or delete it, by emailing
-        <a href="mailto:hello@quantblitz.app">hello@quantblitz.app</a>. Because the app never asks
-        who you are, we may not always be able to match an emailed request to your data; Delete my
-        data always works. You can cancel a subscription bought in the app at any time in your App
-        Store or Google Play account settings. On the website,
-        <strong>Account → Delete my account</strong> removes your account, and anything backed up
-        under it, straight away, and a subscription bought on the website is cancelled from
-        <strong>Account → Manage subscription</strong> or by emailing us.
+        <a href="mailto:hello@quantblitz.app">hello@quantblitz.app</a>. Unless you have signed in,
+        the app doesn't know who you are, so we may not always be able to match an emailed request
+        to your data; Delete my data always works. If you have signed in in the app,
+        <strong>Profile → Delete account</strong> removes your account and everything backed up
+        under it straight away; if you signed in with Apple, Apple asks you to confirm, so that we
+        can also cancel the app's sign-in link with your Apple ID. You can cancel a subscription
+        bought in the app at any time in your App Store or Google Play account settings. On the
+        website, <strong>Account → Delete my account</strong> removes your account, and anything
+        backed up under it, straight away, and a subscription bought on the website is cancelled
+        from <strong>Account → Manage subscription</strong> or by emailing us.
       </p>
       <p>
         If you're in the UK or EU, you can also complain to your data protection authority (in the
