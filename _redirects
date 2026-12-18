@@ -4,6 +4,8 @@
 /r/*  /r/index.html  200
 # Pit links (decision T18): quantblitz.app/p/7K2M9 shows the pit page with that room code.
 /p/*  /p/index.html  200
-# The quant blitz Discord (decision G4). The app links here, so the invite can be replaced without an update.
-/discord  https://discord.gg/RPMY3eZCNC  302
-/discord/  https://discord.gg/RPMY3eZCNC  302
+# The quant blitz Discord (decisions G4, G7). The app links here. Since 2026-12-18 the Discord is the
+# Premium community: this leads to the website's Account page, where a Premium account connects its
+# Discord account and is added to the server. There is no open invite any more.
+/discord  https://quantblitz.io/account/  302
+/discord/  https://quantblitz.io/account/  302
