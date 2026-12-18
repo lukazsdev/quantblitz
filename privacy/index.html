@@ -13,7 +13,7 @@
         <a href="../">quant <span>blitz_</span></a>
       </p>
       <h1>Privacy policy</h1>
-      <p class="muted">Last updated: December 17, 2026</p>
+      <p class="muted">Last updated: December 18, 2026</p>
 
       <p>
         quant blitz is an interview-prep app, and a website at quantblitz.io, for quant trading and
@@ -117,8 +117,33 @@
       <p>
         Like any internet service, our database host and RevenueCat (and Meta, if you allow ad
         measurement) see your IP address when the app connects, and keep it in short-lived server
-        logs for security and troubleshooting. On the website, our hosting provider and, at
-        checkout, Stripe see it in the same way.
+        logs for security and troubleshooting. Our database host also keeps it in the sign-in record
+        of your device and in its security log of account events (see Sign-in records). On the
+        website, our hosting provider and, at checkout, Stripe see it in the same way.
+      </p>
+      <h3>Sign-in records</h3>
+      <p>
+        The app's random ID works like a sign-in, so each install of the app has a sign-in record in
+        our database, whether or not you have an account; so does each browser signed in to the
+        website. A sign-in record holds when that device signed in and when it was last used, the IP
+        address it last connected from, and the browser or app details your device sends (its "user
+        agent": typically the browser or app and its version, and the operating system). It is
+        written when the device signs in and again each time the sign-in is renewed, about once an
+        hour while it is in use. We use it to keep your sign-in working and secure and, for
+        accounts, to run the device limit (see Signing in). A sign-in record is kept until that
+        device signs out, or until the random ID or account it belongs to is deleted (with Delete my
+        data, Delete account, or the automatic deletion of an unused backup), or until the device
+        limit ends it. A device that never signs out (an app deleted, a browser's data cleared, or
+        Safari clearing a site's storage after a week without a visit) leaves its record in place
+        until then.
+      </p>
+      <p>
+        The sign-in service of our database host also keeps a security log of account events in its
+        server logs: sign-ups, sign-ins, renewed sign-ins, sign-outs, and changes to or deletion of
+        an account. Each entry holds the account or random ID, its email address and name if it has
+        them, the IP address and the browser or app details of the request, and the time. The host
+        keeps these logs under its own retention rules; we use them only for security and
+        troubleshooting.
       </p>
       <h3>Reminders</h3>
       <p>
@@ -194,6 +219,17 @@
         instead of a random ID, and RevenueCat receives your account's ID in place of its random
         one, so that Premium bought in the app opens the website too.
       </p>
+      <p>
+        Each device or browser you sign in on has its own sign-in record (see Sign-in records). An
+        account is for one person and can be signed in on up to 4 devices at once. To apply this
+        limit and to stop accounts being shared, every few minutes we compare the sign-in records of
+        each account (never those of a random ID): beyond 4, we may sign out the device used longest
+        ago. While we try the limit out, we don't sign anyone out; we only note who we would have.
+        We keep a note of each sign-in found beyond the limit: the account, the sign-in's ID, when
+        it started and was last used, and whether we signed it out. A note holds no IP address,
+        location or device details. It is deleted 90 days after we signed that device out or, if we
+        didn't, 90 days after we last found it beyond the limit, and when you delete your account.
+      </p>
 
       <h3>Buying Premium on the website</h3>
       <p>
@@ -264,8 +300,9 @@
       <h2>Legal basis</h2>
       <p>
         If you're in the UK or EU: we process this data to provide the app you asked for (contract),
-        and to keep it secure and working (our legitimate interests). Ad measurement with Meta is
-        based on your consent, which you can withdraw anytime in Profile.
+        to keep it secure and working, and to stop accounts being shared (our legitimate interests).
+        Ad measurement with Meta is based on your consent, which you can withdraw anytime in
+        Profile.
       </p>
 
       <h2>How long we keep it</h2>
@@ -284,6 +321,18 @@
         <li>
           A connected Discord account (its ID and username): until you disconnect it or delete your
           account.
+        </li>
+        <li>
+          A device's sign-in record: until that device signs out, the device limit signs it out, or
+          its random ID or account is deleted.
+        </li>
+        <li>
+          The security log of account events: in our database host's server logs, under its
+          retention rules.
+        </li>
+        <li>
+          A note made by the device limit: 90 days after that device was signed out or, if it
+          wasn't, after it was last found beyond the limit; and no longer than your account.
         </li>
         <li>What the website keeps in your browser: until you clear it.</li>
         <li>
